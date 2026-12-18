@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; max-width: 500px; margin: 20px auto; padding: 0 10px; }
+.task { display: flex; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid #ccc; }
+.task span { flex: 1; }
+.task.completed span { text-decoration: line-through; color: gray; }
